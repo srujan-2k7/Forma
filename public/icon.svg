@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="116" fill="#111111" />
+  <!-- Geometric minimal F mark, enlarged -->
+  <g transform="translate(256 256) scale(1.28) translate(-256 -256)">
+    <path d="M188 156H328V200H236V238H306V282H236V356H188V156Z" fill="#F5F5F3" />
+  </g>
+  <!-- Coral signature accent dot -->
+  <circle cx="356" cy="362" r="27" fill="#E8603C" />
+</svg>

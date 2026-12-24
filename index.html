@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Forma — Workout & Calisthenics Tracker</title>
+    <meta name="description" content="Minimal offline-first gym and calisthenics workout tracker with 430+ exercises, training plans, and progress analytics." />
+    <meta name="theme-color" content="#F9F9F7" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Forma" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <meta property="og:title" content="Forma — Workout & Calisthenics Tracker" />
+    <meta property="og:description" content="Minimal offline-first gym and calisthenics workout tracker with 430+ exercises, training plans, and progress analytics." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body class="antialiased selection:bg-[#E8603C]/20 selection:text-[#111111]">
+    <style>
+      #forma-splash{position:fixed;inset:0;background:#F9F9F7;color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;z-index:9999;transition:opacity .55s ease}
+      #forma-splash.dark{background:#000;color:#F5F5F3}
+      #forma-splash .splash-word{font-family:Manrope,system-ui,sans-serif;font-size:26px;font-weight:800;letter-spacing:.14em;transition:opacity .4s ease}
+      #forma-splash .splash-f{transition:opacity .45s ease}
+      #forma-ball{transform-box:fill-box;transform-origin:center;animation:ball-breathe .9s ease-in-out}
+      @keyframes ball-breathe{0%{transform:translateY(0) scale(1)}35%{transform:translateY(-7px) scale(1.06)}65%{transform:translateY(2px) scale(.98)}100%{transform:translateY(0) scale(1)}}
+      #forma-splash.splash-exit{opacity:0;pointer-events:none}
+      #forma-splash.splash-exit .splash-word,#forma-splash.splash-exit .splash-f{opacity:0}
+      #forma-splash.splash-exit #forma-ball{animation:ball-exit .6s cubic-bezier(.5,0,.8,.4) forwards}
+      @keyframes ball-exit{0%{transform:translate(0,0) scale(1);opacity:1}100%{transform:translate(62vw,-34vh) scale(.7);opacity:0}}
+    </style>
+    <div id="forma-splash">
+      <svg width="150" height="150" viewBox="0 0 512 512"><g class="splash-f" transform="translate(256 256) scale(1.28) translate(-256 -256)"><path d="M188 156H328V200H236V238H306V282H236V356H188V156Z" fill="currentColor"/></g><circle id="forma-ball" cx="356" cy="362" r="27" fill="#E8603C"/></svg>
+      <div class="splash-word">FORMA</div>
+    </div>
+    <script>
+      try{var st=JSON.parse(localStorage.getItem('forma_workout_tracker_v2')||'{}');if(st&&st.profile&&st.profile.darkMode){document.getElementById('forma-splash').classList.add('dark');}}catch(e){}
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

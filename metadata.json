@@ -1,0 +1,6 @@
+{
+  "name": "Forma",
+  "description": "Minimal offline-first gym and calisthenics workout tracker with 200+ exercises, training plans, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
