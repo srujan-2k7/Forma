@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="screenshots/logo.png" width="120" alt="Forma logo" />
+<img src="screenshots/hero.png" alt="Forma — workout and calisthenics tracker" />
 
 # Forma
 
@@ -15,8 +15,10 @@ Log sets fast, follow a plan, watch your progress — no account, no ads, no int
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/home-light.png" width="300" alt="Forma home screen, light mode" />
-  <img src="screenshots/home-dark.png" width="300" alt="Forma home screen, AMOLED dark mode" />
+  <img src="screenshots/1-home.png" width="210" alt="Train. Track. Progress." />
+  <img src="screenshots/2-workouts.png" width="210" alt="439 exercises, zero clutter" />
+  <img src="screenshots/3-plan.png" width="210" alt="Plans that fit you" />
+  <img src="screenshots/4-progress.png" width="210" alt="Watch yourself get stronger" />
 </p>
 
 ## Features
@@ -25,6 +27,7 @@ Log sets fast, follow a plan, watch your progress — no account, no ads, no int
 - **Live workout logging** — sets, reps, weight and time, with previous-performance hints
 - **Smart PR detection** — a personal record only counts when you beat a previous saved session
 - **Auto rest timer** — starts when you complete a set, with sound and haptic feedback
+- **Real Android notifications** — live rest countdown in the notification shade when minimized, rest-over alert, and a daily workout reminder
 - **Training plans** — Push Pull Legs, Upper / Lower, Full Body, 5x5 Strength, Beginner and Advanced Calisthenics, plus a custom plan builder
 - **Progress tracking** — volume, streaks, body weight and measurement history
 - **AMOLED dark mode** — pure black, with phone status and navigation bars that match the theme
